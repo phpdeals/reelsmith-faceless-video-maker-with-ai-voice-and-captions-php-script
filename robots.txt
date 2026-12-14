@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/reelsmith-faceless-video-maker-with-ai-voice-and-captions-php-script/sitemap.xml
